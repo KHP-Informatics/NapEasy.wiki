@@ -1,3 +1,5 @@
+(from Christine)
+
 ## Extracted Information
 
 When reviewing papers, curators are asked to extract the following information to create a correlation. These items are usually combined to form a description of the study too.
